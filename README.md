@@ -159,6 +159,11 @@ node --test tests/*.test.js     # match physics, championship, bots, QR encoder,
 - Power-ups that drift down on little clouds (giant ball, speed boots)
 - Goalkeeper role for the last player in your half
 
+## Hosting
+
+The GitHub Pages copy (https://kashikoi.github.io/Uncinus/) forwards visitors to https://www.wafflecade.com/,
+keeping any `?room=` code. The redirect only fires on `kashikoi.github.io`, so forks and local copies run normally.
+
 ## License
 
 [MIT](LICENSE) — free to clone, fork and mod.

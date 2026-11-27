@@ -6,7 +6,8 @@ Checked-in snapshot of working context for Uncinus. If you're an agent picking t
 - **Party sky-soccer**: the Mac shows the pitch (index.html), each phone is a controller (play.html) for one blocky
   player. Part of the kashikoi cloud-themed suite; sibling of **Volutus** (same pairing/relay architecture — keep
   shared files `js/qr.js`, `js/net.js`, `js/util.js`, `relay/src/index.js` in sync when fixing bugs in either).
-  Repo: github.com/kashikoi/Uncinus. Pages: https://kashikoi.github.io/Uncinus/ (served from `main` /).
+  Repo: github.com/kashikoi/Uncinus. Pages: https://kashikoi.github.io/Uncinus/ (served from `main` /) — index.html and play.html
+  redirect to www.wafflecade.com only when `location.hostname === "kashikoi.github.io"`; keep that guard.
 - Player-facing name is **Sky Soccer** (titles, brand, manifest, settings footer); "Uncinus" stays for the repo,
   URLs, `window.Uncinus`, storage keys and the relay.
 - Vanilla HTML/CSS/JS, no build step, no external JS dependencies. Themes Day (default) / Twilight / Night / Random.
